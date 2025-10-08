@@ -1,0 +1,173 @@
+/****** Global style ******/
+:root{
+    --main-color: #ff206e;
+    --bg-light-grey: #f1f1f1;
+}
+body{
+    font-family: "Lato", sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-family: "Roboto", sans-serif;
+}
+*, 
+*::after,
+*::before{
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.main-color{
+    color: var(--main-color);
+}
+.bg-light-grey{
+    background-color: var(--bg-light-grey);
+}
+ul{
+    list-style-type: none;
+}
+.main-title h2{
+    letter-spacing: 10px;
+}
+.main-title h3{
+    color: #E5E5E5;
+    letter-spacing: 20px;
+}
+/****** end Global style ******/
+
+/****** navbar styles ******/
+.my-nav .nav-link.active{
+    color: var(--main-color)  ;
+    position: relative;
+}
+.my-nav .nav-link.active::after{
+    content: '';
+    width: 100%;
+    height: 1PX;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: block;
+    background-color:  var(--main-color);
+}
+.my-nav .nav-link{
+    position: relative;
+}
+.my-nav .nav-link::after{
+    content: '';
+    width: 0%;
+    height: 1PX;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: block;
+    background-color:  var(--main-color);
+    transition: width 0.5s;
+}
+.my-nav .nav-link:hover::after{
+    width: 100%;
+}
+/****** end navbar styles ******/
+
+/****** Header section styles ******/
+.home{
+    min-height: 100vh;
+    background-image: url(../images/header-bg.jpg);
+    background-position: center;
+    background-size: cover;
+
+}
+.home .home-content{
+    color: #fff;
+}
+.home .home-content ul li a{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+   border: 1px solid #333333;
+   border-radius: 50%;
+
+   
+}
+/****** end Header section styles ******/
+
+
+/****** home section styles ******/
+/****** end home section styles ******/
+
+/****** testominal section styles ******/
+.testomonial .chef-img img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    transform: translateY(50%);
+}
+.testomonial .chef .chef-contant h3::after{
+    content: '';
+    width: 75px;
+    height: 2px;
+    display: block;
+    background-color: #000;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.testomonial .carousel-indicators [data-bs-target]{
+    width: 50px;
+    height: 50px ;
+    background-color: red;
+    border-radius: 50%;
+    text-indent: 0;
+    
+
+}
+/****** end testominal section styles ******/
+
+/****** services section styles ******/
+.services .nav-link{
+    color: #000;
+}
+.servisces .nav-link.active{
+    color: #fff;
+}
+/****** end services section styles ******/
+
+
+
+/* =========================================== */
+.contant .chif-img img{
+    width: 100px;
+    height: 100px;
+    transform: translateY(50%);
+
+}
+.contant .chif h3::after{
+    content: '';
+    width: 75px;
+    height: 2px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #000;
+}
+.contant .carousel-indicators [data-bs-target]{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: red;
+    text-indent: 0;
+    
+}
+
+/* =========================================== */
